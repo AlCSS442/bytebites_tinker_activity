@@ -8,3 +8,4 @@ print(catalog.filter_by_category("Drinks"))
 
 t = Transaction([burger, soda])
 print(t.compute_total_cost())
+#got 11.48
